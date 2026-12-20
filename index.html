@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سَكينة — قرآن وأذكار ومواقيت</title>
+<meta name="description" content="مصحف كامل بثمانية قراء، أذكار اليوم والليلة، ومواقيت صلاة محسوبة في جهازك.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#1F5C43">
+<link rel="preload" href="assets/fonts/Amiri-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/IBMPlexSansArabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%231F5C43'/><rect x='9' y='9' width='14' height='14' fill='none' stroke='%23FBFDFB' stroke-width='1.6'/><rect x='9' y='9' width='14' height='14' fill='none' stroke='%23FBFDFB' stroke-width='1.6' transform='rotate(45 16 16)'/></svg>">
+</head>
+<body data-page="home">
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">س</span>
+      <span>
+        <span class="brand__name">سَكينة</span>
+        <span class="brand__sub">قرآن وأذكار ومواقيت</span>
+      </span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="القائمة"><span data-icon="menu"></span></button>
+    <nav class="nav" id="nav" data-open="false">
+      <a class="nav__link" href="quran.html">المصحف</a>
+      <a class="nav__link" href="adhkar.html">الأذكار</a>
+      <a class="nav__link" href="prayer.html">المواقيت</a>
+      <a class="nav__link" href="about.html">عن التطبيق</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="band band--hero">
+    <img src="assets/img/kaaba.jpg" srcset="assets/img/kaaba-sm.jpg 700w, assets/img/kaaba.jpg 1400w" sizes="100vw" alt="المسجد الحرام ليلًا والطواف حول الكعبة" width="1400" height="630">
+    <div class="band__veil"></div>
+    <div class="band__caption">
+      <h2>طمأنينة تُقرأ وتُسمع</h2>
+      <span>١١٤ سورة · ٨ قراء · مواقيت دقيقة</span>
+    </div>
+  </div>
+
+  <section class="wrap hero">
+    <div class="hero__mark"><span data-icon="mosque"></span></div>
+    <h1>سَكينة</h1>
+    <p class="hero__lede">مصحف كامل بصوت ثمانية من كبار القراء، وأذكار اليوم والليلة، ومواقيت الصلاة محسوبة في جهازك — في مكان واحد بلا تشتيت.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="quran.html">افتح المصحف</a>
+      <a class="btn btn--ghost" href="prayer.html">مواقيت اليوم</a>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div id="verse-card"></div>
+  </section>
+
+  <section class="wrap section">
+    <div class="two-col">
+      <div id="next-prayer"></div>
+      <div id="last-read"></div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section__head">
+      <div class="eyebrow">أقسام التطبيق</div>
+      <h2>ثلاثة أبواب، بلا زحام</h2>
+      <p>كل باب يؤدي غرضًا واحدًا. لا قوائم جانبية ولا إعدادات مخفية.</p>
+    </div>
+    <div class="doors">
+      <a class="door" href="quran.html">
+        <div class="door__icon"><span data-icon="book-open"></span></div>
+        <h3>المصحف</h3>
+        <p>السور ١١٤ كاملة، مع اختيار القارئ وحجم الخط، وحفظ آخر موضع وصلت إليه.</p>
+      </a>
+      <a class="door" href="adhkar.html">
+        <div class="door__icon"><span data-icon="sunrise"></span></div>
+        <h3>الأذكار</h3>
+        <p>أذكار الصباح والمساء والنوم، بعدّاد لكل ذكر يبقى محفوظًا حتى تُتمّه.</p>
+      </a>
+      <a class="door" href="prayer.html">
+        <div class="door__icon"><span data-icon="clock"></span></div>
+        <h3>المواقيت</h3>
+        <p>ستة مواقيت لأي مدينة، وعدّاد للصلاة القادمة، والتاريخ الهجري في السطر نفسه.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section__head">
+      <div class="eyebrow">القراء</div>
+      <h2>ثمانية أصوات، اختيارك يبقى محفوظًا</h2>
+      <p>تختار القارئ مرة واحدة، فيُطبَّق على كل سورة تفتحها بعدها.</p>
+    </div>
+    <div class="chips" id="reciters"></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__col">
+        <div class="brand__mark" style="margin-block-end:var(--s-4)">س</div>
+        <p class="small dim" style="max-width:32ch">تطبيق هادئ للقراءة والسماع: مصحف كامل بثمانية قراء، أذكار اليوم والليلة، ومواقيت صلاة تُحسب في جهازك.</p>
+      </div>
+      <div class="footer__col">
+        <h4>الصفحات</h4>
+        <ul>
+          <li><a href="quran.html">المصحف</a></li>
+          <li><a href="adhkar.html">الأذكار</a></li>
+          <li><a href="prayer.html">المواقيت</a></li>
+          <li><a href="about.html">عن التطبيق</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>ملاحظات</h4>
+        <ul>
+          <li class="dim">لا حساب ولا إعلان</li>
+          <li class="dim">يعمل بلا اتصال بعد التحميل</li>
+          <li class="dim">المواقيت تقديرية — راجع مسجدك</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>سَكينة · إصدار ١٫٠</span>
+      <span>١١٤ سورة · ٨ قراء · ١٥ سورة جاهزة بلا اتصال</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/data-quran.js"></script>
+<script src="assets/js/data-rec.js"></script>
+<script src="assets/js/data-adhkar.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
